@@ -1,0 +1,7 @@
+{
+    "communication_mode": "ble",
+    "ssid": "BrainBox8_CoreAP",
+    "password": "abcd102030",
+    "server_ip": "192.168.4.1",
+    "server_port": 5005
+}
